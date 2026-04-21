@@ -1,0 +1,9 @@
+### Шаг 4: Создаём .gitignore
+
+```bash
+cat > .gitignore << 'EOF'
+*.class
+.idea/
+*.iml
+.DS_Store
+EOF
